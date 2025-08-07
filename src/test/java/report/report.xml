@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="46.756" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-08-05T07:55:10.228484100Z">
+<testcase classname="Amazon Document" name="Userid Testing" time="20.184">
+<system-out><![CDATA[
+Given i open "chrome" with url "https://www.amazon.in" i intialize report "amazonlogin" for test "test21".passed
+When i click signin.........................................................passed
+And enter valid userid "paragguide@yahoo.co.in".............................passed
+And click continue button...................................................passed
+Then validate userid and password should be displayed.......................passed
+And one way line railway "hii" so go there "bye"............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Amazon Document" name="Password testing" time="26.371">
+<system-out><![CDATA[
+When i enter password "RMinfotech12#&&".....................................passed
+Then validate password......................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="20.029" tests="2" skipped="0" failures="1" errors="0" timestamp="2025-08-05T07:52:50.928847500Z">
+<testcase classname="Amazon Document" name="Userid Testing" time="19.802">
+<system-out><![CDATA[
+Given i open "chrome" with url "https://www.amazon.in" i intialize report "amazonlogin" for test "test21".passed
+When i click signin.........................................................passed
+And enter valid userid "paragguide@yahoo.co.in".............................passed
+And click continue button...................................................passed
+Then validate userid and password should be displayed.......................passed
+And one way line railway "hii" so go there "bye"............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Amazon Document" name="Password testing" time="0.017">
+<failure type="java.lang.AssertionError" message="user id is invaliod..">
+<![CDATA[java.lang.AssertionError: user id is invaliod..
+	at org.junit.Assert.fail(Assert.java:89)
+	at testcases.Login.i_enter_password(Login.java:92)
+	at ✽.i enter password "RMinfotech12#&&"(file:///C:/Users/HP/eclipse-workspace/FrameWorkCucumber/src/test/resources/feature/document.feature:12)
+]]>
+</failure>
+<system-out><![CDATA[
+When i enter password "RMinfotech12#&&".....................................failed
+Then validate password......................................................skipped
+]]></system-out>
+</testcase>
+</testsuite>
